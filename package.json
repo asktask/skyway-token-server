@@ -1,0 +1,6 @@
+{
+  "name": "skyway-token-server",
+  "private": true,
+  "type": "module",
+  "dependencies": {}
+}
